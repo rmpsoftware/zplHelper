@@ -17,12 +17,12 @@
     <IncludeSymbols>true</IncludeSymbols>
     <SymbolPackageFormat>snupkg</SymbolPackageFormat>
     <RootNamespace>BinaryKits.Zpl</RootNamespace>
-    <SkiaSharpVersion>4.157.0</SkiaSharpVersion>
+    <SkiaSharpVersion>4.159.0</SkiaSharpVersion>
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="SkiaSharp.HarfBuzz" Version="$(SkiaSharpVersion)" />
     <PackageReference Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="$(SkiaSharpVersion)" />
-    <PackageReference Include="HarfBuzzSharp.NativeAssets.Linux" Version="14.4.0.200" />
+    <PackageReference Include="HarfBuzzSharp.NativeAssets.Linux" Version="15.0.0.100" />
     <PackageReference Include="ZXing.Net" Version="0.16.11" />
   </ItemGroup>
   <ItemGroup>
